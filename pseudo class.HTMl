@@ -1,0 +1,134 @@
+// ...existing code...
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>CSS Pseudo-class Demo</title>
+    <style>
+        body {
+            font-family: system-ui, Arial;
+            margin: 20px;
+            background: #f7f7fb;
+            color: #222
+        }
+
+        h1 {
+            margin-bottom: 10px
+        }
+
+        a {
+            color: #0366d6;
+            text-decoration: none;
+            margin-right: 12px
+        }
+
+        a:visited {
+            color: #6a4c9d
+        }
+
+        a:hover {
+            text-decoration: underline;
+            color: #023e8a
+        }
+
+        button {
+            padding: 8px 12px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+            background: #fff;
+            cursor: pointer;
+            transition: .12s
+        }
+
+        button:hover {
+            background: #eef6ff;
+            border-color: #8ab4ff
+        }
+
+        button:active {
+            transform: scale(.98)
+        }
+
+        button:focus {
+            outline: 3px solid rgba(26, 115, 232, .18);
+            outline-offset: 2px
+        }
+
+        .muted button:disabled {
+            background: #f0f0f2;
+            color: #999;
+            border-color: #ddd;
+            cursor: not-allowed
+        }
+
+        ul.examples {
+            margin: 12px 0;
+            padding-left: 18px;
+            max-width: 480px
+        }
+
+        ul.examples li {
+            padding: 8px 10px;
+            margin: 6px 0;
+            background: #fff;
+            border-radius: 6px;
+            border: 1px solid #e6e6eb
+        }
+
+        ul.examples li:first-child {
+            background: #e8f5e9;
+            border-color: #c8e6c9
+        }
+
+        ul.examples li:last-child {
+            background: #fff3e0;
+            border-color: #ffe0b2
+        }
+
+        ul.examples li:nth-child(odd) {
+            font-weight: 600
+        }
+
+        input[type="text"] {
+            padding: 8px 10px;
+            border-radius: 6px;
+            border: 1px solid #ccc
+        }
+
+        input[type="text"]:focus {
+            border-color: #5b9cff;
+            box-shadow: 0 4px 12px rgba(91, 156, 255, .12);
+            outline: none
+        }
+
+        .note {
+            display: block;
+            margin-top: 8px;
+            color: #555;
+            font-size: 90%
+        }
+    </style>
+</head>
+
+<body>
+    <h1>CSS Pseudo-class Demo</h1>
+    <h2>Links</h2>
+    <a href="#" id="link1">Default</a> <a href="#" id="link2">Visited / Hover</a>
+    <span class="note">Hover & click links to see styles.</span>
+    <h2>Buttons</h2>
+    <button>Normal</button> <button autofocus>Autofocus</button> <button disabled>Disabled</button>
+    <h2>List Pseudo-classes</h2>
+    <ul class="examples">
+        <li>First item</li>
+        <li>Second item</li>
+    </ul>
+    <h2>Input :focus</h2>
+    <label>Name: <input type="text" placeholder="Click to focus"></label>
+    <footer class="note">Try tabbing to focus input or buttons.</footer>
+    <p class="note">Use developer tools to inspect pseudo-classes.</p>
+
+
+</body>
+
+</html>
+// ...existing code...
